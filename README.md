@@ -37,6 +37,7 @@ repo: https://github.com/... # optional "Source" link
 tool: react # optional badge, an id from src/content/tools.ts
 tech: [React, Vercel]
 role: Design, develop, deploy.
+builtWith: Claude for the code. # optional, AI and image tools
 hidden: false # true hides it without deleting
 ---
 

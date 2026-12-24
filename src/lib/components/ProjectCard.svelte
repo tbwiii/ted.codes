@@ -51,6 +51,13 @@
 				</div>
 			{/if}
 
+			{#if project.builtWith}
+				<div>
+					<h4 class="label">Built with</h4>
+					<p>{project.builtWith}</p>
+				</div>
+			{/if}
+
 			{#if project.tech.length}
 				<ul class="tech" aria-label="Tech">
 					{#each project.tech as t}<li>{t}</li>{/each}
