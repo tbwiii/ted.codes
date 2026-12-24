@@ -123,6 +123,11 @@
 		}
 	}
 
+	/* Keeps a long title from stretching its column and shrinking the screenshot. */
+	.info {
+		min-width: 0;
+	}
+
 	.index {
 		font-family: var(--font-mono);
 		font-size: 0.8rem;
@@ -230,6 +235,7 @@
 		font-weight: 800;
 		text-transform: uppercase;
 		letter-spacing: 0.06em;
+		text-wrap: balance;
 		color: #4a0a45;
 		background: #f5b3ff;
 		transform: skewX(-20deg);
