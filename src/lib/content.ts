@@ -16,6 +16,8 @@ export type Project = {
 	tool?: Tool;
 	tech: string[];
 	role?: string;
+	/** What it was made with, such as AI and image tools. */
+	builtWith?: string;
 	/** Rendered HTML from the markdown body. */
 	body: string;
 	cover?: string;
@@ -30,6 +32,7 @@ type Frontmatter = {
 	tool?: string;
 	tech?: string[];
 	role?: string;
+	builtWith?: string;
 	cover?: string;
 	hidden?: boolean;
 };
@@ -80,6 +83,7 @@ function parseProject(path: string, raw: string): Project {
 		tool,
 		tech: data.tech ?? [],
 		role: data.role,
+		builtWith: data.builtWith,
 		body: marked.parse(match[2].trim(), { async: false }),
 		cover,
 		hidden: data.hidden ?? false

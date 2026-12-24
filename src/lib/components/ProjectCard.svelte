@@ -51,6 +51,13 @@
 				</div>
 			{/if}
 
+			{#if project.builtWith}
+				<div>
+					<h4 class="label">Built with</h4>
+					<p>{project.builtWith}</p>
+				</div>
+			{/if}
+
 			{#if project.tech.length}
 				<ul class="tech" aria-label="Tech">
 					{#each project.tech as t}<li>{t}</li>{/each}
@@ -123,6 +130,11 @@
 		}
 	}
 
+	/* Keeps a long title from stretching its column and shrinking the screenshot. */
+	.info {
+		min-width: 0;
+	}
+
 	.index {
 		font-family: var(--font-mono);
 		font-size: 0.8rem;
@@ -147,7 +159,10 @@
 		text-shadow: var(--neon-pink);
 		transform: rotate(-5deg);
 		margin: 0 0 -0.45em -0.1em;
-		white-space: nowrap;
+		/* Long titles wrap; the extra width lets a slightly long one stay on a single line. */
+		width: max-content;
+		max-width: calc(100% + 2.5rem);
+		text-wrap: balance;
 	}
 
 	.panel {
@@ -227,6 +242,7 @@
 		font-weight: 800;
 		text-transform: uppercase;
 		letter-spacing: 0.06em;
+		text-wrap: balance;
 		color: #4a0a45;
 		background: #f5b3ff;
 		transform: skewX(-20deg);

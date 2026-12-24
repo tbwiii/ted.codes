@@ -1,6 +1,6 @@
 ---
 title: This Website!
-order: 4
+order: 7
 url: '#top'
 repo: https://github.com/tbwiii/ted.codes
 tool: svelte
