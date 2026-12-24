@@ -1,6 +1,6 @@
 ---
 title: MuscleWiki
-order: 2
+order: 5
 url: https://musclewiki.com/
 tool: react
 tech: [Figma, Django, SCSS, React, Docker]

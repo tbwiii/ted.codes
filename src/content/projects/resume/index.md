@@ -1,6 +1,6 @@
 ---
 title: My Resume
-order: 5
+order: 8
 url: https://resume.ted.codes
 tool: react
 tech: [React, TypeScript, Vite, Tailwind, shadcn/ui, MagicUI, Framer Motion, Vercel, Responsive, Print Styles]

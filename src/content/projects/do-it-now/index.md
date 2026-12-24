@@ -1,6 +1,6 @@
 ---
 title: Do It Now!
-order: 6
+order: 9
 url: https://itshoid.itch.io/do-it-now
 tool: godot
 tech: [Godot, GDScript, Aseprite]

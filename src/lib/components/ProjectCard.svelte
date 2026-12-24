@@ -147,7 +147,10 @@
 		text-shadow: var(--neon-pink);
 		transform: rotate(-5deg);
 		margin: 0 0 -0.45em -0.1em;
-		white-space: nowrap;
+		/* Long titles wrap; the extra width lets a slightly long one stay on a single line. */
+		width: max-content;
+		max-width: calc(100% + 2.5rem);
+		text-wrap: balance;
 	}
 
 	.panel {
